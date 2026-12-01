@@ -1,0 +1,19 @@
+display_name: "招聘平台服务招投标商机雷达"
+display_name_en: "Recruitment Platform Service Tender Opportunity Radar"
+short_description: "发现招聘平台服务招投标线索，核验平台建设运营、订阅与运维服务边界"
+description: "查询招聘平台服务、线上招聘与人才网平台、招聘会与双选会平台及公共就业服务平台的采购、中标与采购意向公告，覆盖平台新建、升级改造、订阅租赁、运营服务、集成实施及运维；具体平台形态、渠道、功能模块、服务范围与期限、部署方式、用户规模及接口集成以公告及采购文件原文为准，不预设固定配置。默认全国近30个自然日第1页，按需核验建设性质、服务范围、渠道与功能、接口集成、数据迁移、部署与许可、信创与等保要求及金额口径，分析默认近6个月有限样本。区分平台建设开发、软件许可与SaaS订阅、平台运营服务、招聘会与活动平台服务、运维服务及配套硬件；纯招聘代理与猎头、劳务派遣与人力外包服务、招聘广告投放、单独招聘软件采购、人力资源数字化管理平台、考试测评系统及通用信息化大包不自动纳入。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $recruitment-platform-service-tender-opportunity-radar 查找招聘平台服务招投标商机，并依据公告核验服务范围、渠道与功能、部署方式、服务期限和接口集成。"
+examples_zh:
+  - "查全国近30天招聘平台服务采购公告，先看第1页。"
+  - "核验这份招标是否明确写出招聘平台的服务范围、渠道与功能、部署方式、服务期限和接口集成。"
+  - "分析近6个月招聘平台服务招投标公告的地区分布，区分平台建设开发、SaaS订阅和平台运营服务，说明样本范围与限制。"
+examples_en:
+  - "Find recruitment platform service procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the service scope, channels and functions, deployment, service period and interfaces of the recruitment platform."
+  - "Analyze the regional distribution of recruitment platform service tenders over the last six months, separating platform development, SaaS subscriptions and platform operation services, and state the sample limits."
+interface:
+  display_name: "招聘平台服务招投标商机雷达"
+  short_description: "发现招聘平台服务招投标线索，核验平台建设运营、订阅与运维服务边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $recruitment-platform-service-tender-opportunity-radar 查找并核验招聘平台服务招投标商机。"
